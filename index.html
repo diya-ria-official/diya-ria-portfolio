@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 <meta name="description" content="Diya and Ria — fashion and lifestyle creators. Glam looks, college days, café moments and brand collaborations." />
 <link rel="icon" href="data:," />
 <title>Diya + Ria — Fashion &amp; Lifestyle Portfolio</title>
@@ -16,15 +16,7 @@
     --wine:#7a1f2e; --wine-deep:#4a101c; --wine-soft:#f7e8ea;
     --gold:#b98a44; --line:#e9dcde; --chip:#f7eef0;
     --shadow:0 24px 60px rgba(74,16,28,.16);
-    color-scheme:light dark;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#161013; --surface:#20161a; --ink:#f6ecec; --muted:#c4a9ae;
-      --wine:#e08a97; --wine-deep:#2a1218; --wine-soft:#2e1a20;
-      --gold:#d3a860; --line:#3a272d; --chip:#2b1c21;
-      --shadow:0 24px 60px rgba(0,0,0,.5);
-    }
+    color-scheme:light;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -47,7 +39,6 @@
   }
   .btn:hover{transform:translateY(-2px)}
   .btn-solid{background:var(--wine);color:#fff}
-  @media (prefers-color-scheme: dark){ .btn-solid{color:#2a1218} }
   .btn-ghost{background:transparent;color:var(--wine)}
   .btn-ghost:hover{background:var(--wine-soft)}
   .btn svg{width:18px;height:18px;flex:none}
@@ -137,7 +128,6 @@
     transition:background .18s ease,color .18s ease;
   }
   .filters button[aria-pressed="true"]{background:var(--wine);color:#fff}
-  @media (prefers-color-scheme: dark){ .filters button[aria-pressed="true"]{color:#2a1218} }
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .card{
     position:relative;border:none;padding:0;cursor:pointer;background:none;border-radius:6px;
